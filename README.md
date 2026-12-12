@@ -1,5 +1,6 @@
 # 💫 About Me:
 🎓 Pursuing B.Tech in Computer Science at Lovely Professional University<br>💻 Passionate about building modern, user-centric web experiences and product-driven solutions<br>🌱 Currently exploring full-stack development, AI workflows, scalable architecture, and system design<br>🚀 I enjoy turning ideas into polished, functional, and impactful digital experiences
+
 Working on -Trace-Vault a Platform for the users to store their exported whatsapp and instagtram chat 
 
 ## 🌐 Socials:
