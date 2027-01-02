@@ -7,7 +7,7 @@
   </a>
   <br/><br/>
   <a href="https://github.com/Ansh339412"><img src="https://img.shields.io/badge/GitHub-34423B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://linkedin.com/in/anshpreet-singh-57974b"><img src="https://img.shields.io/badge/LinkedIn-315C55?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/anshpreet339412/"><img src="https://img.shields.io/badge/LinkedIn-315C55?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://anshpreet2009portfolio.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-A88963?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:hakikatsingh099@gmail.com"><img src="https://img.shields.io/badge/Email-786B5D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <br/><br/>
@@ -133,7 +133,7 @@ A selection of projects and experiments. Descriptions are based on the repositor
 <div align="center">
   <h3>Thanks for stopping by.</h3>
   <p>Always learning. Always iterating. Building one useful thing at a time.</p>
-  <a href="https://linkedin.com/in/anshpreet-singh-57974b">LET'S CONNECT ↗</a>
+  <a href="https://www.linkedin.com/in/anshpreet339412/">LET'S CONNECT ↗</a>
   <br/><br/>
   <img src="assets/hero-light.svg" width="100%" alt="Anshpreet Singh"/>
 </div>
