@@ -99,21 +99,21 @@ def make_walkthrough():
             for yy in range(H):
                 for xx in range(W):
                     glow = max(0, 1 - (((xx - (720 + scene_i * 25)) / 560) ** 2 + ((yy - 90) / 300) ** 2) ** 0.5)
-                    px[xx, yy] = (int(20 + 15 * glow), int(23 + 18 * glow), int(22 + 14 * glow))
+                    px[xx, yy] = (int(248 - 5 * glow), int(247 - 5 * glow), int(240 - 5 * glow))
             d = ImageDraw.Draw(im)
-            d.rounded_rectangle((24, 22, W-24, H-22), radius=20, outline=(65, 70, 64), width=1)
-            d.text((58, 55), "BUILD LOG     /     ANSHPREET SINGH", font=font(13, True), fill=(142, 170, 154))
-            d.text((58, 111), eyebrow, font=font(14, True), fill=(184, 155, 114))
-            d.text((58, 145), headline, font=font(29, True), fill=(242, 238, 231))
-            d.text((58, 192), sub, font=font(15), fill=(176, 179, 170))
-            d.rounded_rectangle((58, 250, 900, 258), radius=4, fill=(49, 54, 49))
+            d.rounded_rectangle((24, 22, W-24, H-22), radius=20, outline=(215, 221, 213), width=1)
+            d.text((58, 55), "BUILD LOG     /     ANSHPREET SINGH", font=font(13, True), fill=(85, 123, 112))
+            d.text((58, 111), eyebrow, font=font(14, True), fill=(85, 123, 112))
+            d.text((58, 145), headline, font=font(29, True), fill=(38, 49, 44))
+            d.text((58, 192), sub, font=font(15), fill=(105, 117, 110))
+            d.rounded_rectangle((58, 250, 900, 258), radius=4, fill=(225, 229, 223))
             progress = (scene_i + (step + 1) / 12) / 4
             d.rounded_rectangle((58, 250, 58 + int(842 * progress), 258), radius=4, fill=(184, 155, 114))
-            d.text((58, 278), "A CONTINUOUS CYCLE OF LEARNING & MAKING", font=font(10, True), fill=(125, 132, 124))
+            d.text((58, 278), "A CONTINUOUS CYCLE OF LEARNING & MAKING", font=font(10, True), fill=(123, 129, 123))
             d.text((850, 278), tag, font=font(10, True), fill=(142, 170, 154), anchor="ra")
             # Small moving focus marker gives the sequence a subtle sense of motion.
             marker_x = 720 + int(100 * step / 11)
-            d.ellipse((marker_x-5, 65, marker_x+5, 75), fill=(199, 139, 104))
+            d.ellipse((marker_x-5, 65, marker_x+5, 75), fill=(180, 106, 69))
             frames.append(im)
     frames[0].save(OUT / "profile-walkthrough.gif", save_all=True, append_images=frames[1:], duration=95, loop=0, optimize=True)
 
