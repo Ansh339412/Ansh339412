@@ -46,7 +46,7 @@ def language_totals():
     return totals
 
 def make_language_svg(totals):
-    palette = ["#B89B72", "#8EAA9A", "#C78B68", "#9C8BB5", "#7195A8", "#B7A6A0"]
+    palette = ["#557B70", "#B46A45", "#8EAA9A", "#C5A66D", "#78908A", "#A88D7A"]
     total = sum(totals.values())
     ranked = totals.most_common(6)
     if not ranked or total == 0:
@@ -58,18 +58,18 @@ def make_language_svg(totals):
         pct = value / total * 100
         width = max(2, 500 * pct / 100)
         color = palette[i % len(palette)]
-        rows.append(f'<text x="42" y="{y}" fill="#E8E1D6" font-size="15" font-family="Arial">{name}</text>')
-        rows.append(f'<text x="558" y="{y}" fill="#B9B1A5" font-size="14" text-anchor="end" font-family="Arial">{pct:.1f}%</text>')
-        rows.append(f'<rect x="42" y="{y+13}" width="516" height="8" rx="4" fill="#292B2A"/>')
+        rows.append(f'<text x="42" y="{y}" fill="#26312C" font-size="15" font-family="Arial">{name}</text>')
+        rows.append(f'<text x="558" y="{y}" fill="#69756E" font-size="14" text-anchor="end" font-family="Arial">{pct:.1f}%</text>')
+        rows.append(f'<rect x="42" y="{y+13}" width="516" height="8" rx="4" fill="#E1E5DF"/>')
         rows.append(f'<rect x="42" y="{y+13}" width="{width:.1f}" height="8" rx="4" fill="{color}"/>')
         y += 58
     height = max(170, y + 5)
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="600" height="{height}" viewBox="0 0 600 {height}">
-<rect width="600" height="{height}" rx="18" fill="#171918"/>
-<text x="42" y="42" fill="#B89B72" font-size="12" letter-spacing="2.5" font-family="Arial">CODE DISTRIBUTION</text>
-<text x="42" y="70" fill="#F2EEE7" font-size="20" font-family="Arial" font-weight="bold">Most used languages</text>
+<rect width="600" height="{height}" rx="18" fill="#F7F5EF"/>
+<text x="42" y="42" fill="#557B70" font-size="12" letter-spacing="2.5" font-family="Arial">CODE DISTRIBUTION</text>
+<text x="42" y="70" fill="#26312C" font-size="20" font-family="Arial" font-weight="bold">Most used languages</text>
 {''.join(rows)}
-<text x="42" y="{height-12}" fill="#777D77" font-size="10" font-family="Arial">Calculated from public, non-fork repositories · refreshed by GitHub Actions</text>
+<text x="42" y="{height-12}" fill="#7B817B" font-size="10" font-family="Arial">Calculated from public, non-fork repositories · refreshed by GitHub Actions</text>
 </svg>'''
     (OUT / "languages.svg").write_text(svg, encoding="utf-8")
 
