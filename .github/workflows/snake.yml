@@ -1,12 +1,16 @@
-name: Generate GitHub Contribution Snake
+name: Generate GitHub Profile Visuals
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 2 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+    paths:
+      - "README.md"
+      - "scripts/generate_profile_assets.py"
+      - ".github/workflows/snake.yml"
 
 permissions:
   contents: write
@@ -14,12 +18,25 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate snake SVG
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image dependency
+        run: python -m pip install --disable-pip-version-check Pillow
+
+      - name: Generate language stats and walkthrough GIF
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_profile_assets.py
+
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: Ansh339412
@@ -27,7 +44,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Publish generated SVGs
+      - name: Publish generated profile assets
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
@@ -35,5 +52,5 @@ jobs:
           git rm -rf . || true
           cp -r dist/* .
           git add .
-          git diff --cached --quiet || git commit -m "Generate contribution snake"
+          git diff --cached --quiet || git commit -m "Refresh generated profile visuals"
           git push origin HEAD:output --force
