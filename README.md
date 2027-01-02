@@ -29,6 +29,10 @@ I'm **Anshpreet Singh**, a Computer Science student at **Lovely Professional Uni
   <img src="assets/workflow-dark.svg" width="100%" alt="My workflow: understand, design, build, test and refine"/>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/profile-walkthrough.gif" width="100%" alt="Animated walkthrough of my build process: think, design, build and refine"/>
+</p>
+
 ## 02 / Selected work
 
 A selection of projects and experiments. Descriptions are based on the repositories and their current implementation.
@@ -96,8 +100,8 @@ A selection of projects and experiments. Descriptions are based on the repositor
   <a href="https://github.com/Ansh339412">
     <img height="175" src="https://github-readme-stats.vercel.app/api?username=Ansh339412&show_icons=true&hide_border=true&bg_color=00000000&title_color=B89B72&icon_color=8EAA9A&text_color=9B9B9B&rank_icon=github" alt="GitHub statistics"/>
   </a>
-  <a href="https://github.com/Ansh339412">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansh339412&layout=compact&hide_border=true&bg_color=00000000&title_color=B89B72&text_color=9B9B9B" alt="Most used languages"/>
+  <a href="https://github.com/Ansh339412?tab=repositories">
+    <img height="175" src="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/languages.svg" alt="Most used languages calculated from public repositories"/>
   </a>
 </p>
 <p align="center">
