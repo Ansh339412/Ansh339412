@@ -1,85 +1,82 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Anshpreet Singh — developer building thoughtful digital experiences." />
+    <img src="assets/hero-light.svg" width="100%" alt="Anshpreet Singh — computer science student and developer." />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/anshpreet-singh-57974b">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:hakikatsingh099@gmail.com">Email</a>
-  &nbsp;·&nbsp;
+  <a href="https://github.com/Ansh339412">GitHub</a> ·
+  <a href="https://linkedin.com/in/anshpreet-singh-57974b">LinkedIn</a> ·
+  <a href="mailto:hakikatsingh099@gmail.com">Email</a> ·
   <a href="https://anshpreet2009portfolio.lovable.app/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="#selected-work">Selected work</a>
 </p>
 
-<p align="center"><strong>Computer Science student · Full-stack development · Exploring AI and cybersecurity</strong></p>
+<p align="center"><strong>Computer Science student at Lovely Professional University</strong><br/>
+Web development · Python · Product-minded problem solving</p>
 
-I’m **Anshpreet Singh**, a Computer Science student at **Lovely Professional University**. I enjoy turning ideas into useful, well-crafted software — from responsive interfaces to applications backed by real data.
+I’m Anshpreet Singh. I enjoy taking an idea from a rough concept to a working application — thinking through the user journey, building the interface, connecting data, and improving the details through testing.
 
-My current focus is strengthening my foundations in **Python, JavaScript, HTML and CSS**, while learning how frontend experiences, backend logic, databases and security fit together in a complete product.
+Right now, I’m strengthening my foundations in **Python, JavaScript, HTML and CSS** while learning how complete web applications are structured, secured and maintained.
 
-## How I approach building
+## The way I build
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
-    <img src="assets/workflow-light.svg" width="100%" alt="My development loop: understand the problem, design the experience, build the system, test and improve." />
+    <img src="assets/workflow-light.svg" width="100%" alt="A four-step development loop: understand, design, build, test and refine." />
   </picture>
 </p>
 
-I like projects that solve a real problem. My approach is to understand the user journey first, build the smallest coherent version, validate the important flows, and improve the details without losing sight of reliability.
+I value clear problem definitions, understandable code and honest documentation. I prefer showing what a project actually does — including its constraints — rather than dressing it up with unsupported claims.
 
-## Selected work
+## Featured project
 
 <p align="center">
   <a href="https://github.com/Ansh339412/Real-estate-Website">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/card-hearth-dark.svg">
-      <img src="assets/card-hearth-light.svg" width="100%" alt="Hearth and Key — real-estate listing web application built with React, TypeScript, Tailwind CSS and Supabase." />
+      <img src="assets/card-hearth-light.svg" width="100%" alt="Hearth and Key real-estate listing web application." />
     </picture>
   </a>
 </p>
 
-### Hearth & Key — Real-estate web application
+### Hearth & Key — Real-estate listing application
 
-A real-estate listing experience focused on making property discovery and listing management straightforward.
+A web application for discovering property listings and managing listings through user accounts.
 
-- **Frontend:** React, TypeScript, Vite, Tailwind CSS and Framer Motion.
-- **Data and authentication:** Supabase / PostgreSQL integration.
-- **Product flows:** account access, property listings, favourites, filters and owner-managed listing updates.
-- **Engineering:** shared repository layer, form validation, protected routes and database-level access rules.
+- **Interface:** React, TypeScript, Vite, Tailwind CSS and Framer Motion.
+- **Data layer:** Supabase with PostgreSQL.
+- **User flows:** account registration and sign-in, property listings, favourites, filtering and owner-managed listing updates.
+- **Validation and security:** Zod form validation, database constraints, Row Level Security policies and protected routes.
+- **Quality checks:** project scripts include a production build and unit, accessibility and interaction tests.
 
-[Explore the repository](https://github.com/Ansh339412/Real-estate-Website) · [Visit the deployed project](https://ansh339412.github.io/Real-estate-Website/)
+[View source code](https://github.com/Ansh339412/Real-estate-Website) · [Open the deployed site](https://ansh339412.github.io/Real-estate-Website/)
 
-## Currently exploring
+## Earlier builds & technical explorations
 
-| Area | What I’m working towards |
+These repositories represent earlier learning projects. They are useful snapshots of concepts I have practised, rather than claims of production-ready products.
+
+| Project | What the code explores |
 |---|---|
-| **Trace Vault** | Exploring a platform concept for organising exported WhatsApp and Instagram conversations. |
-| **SochSpace** | Exploring a digital space for preserving personal memories. |
-| **AI and document workflows** | Learning how AI-assisted systems can work with user-provided information and give useful, verifiable results. |
-| **Cybersecurity** | Building foundational knowledge through IBM cybersecurity coursework and practical learning. |
-
-These are learning and development explorations; I’ll add dedicated repositories and demos as they become ready to share.
+| [Book Santa](https://github.com/Ansh339412/book-santa-stage-3) | A React Native app prototype with book request and donation screens, Firebase-backed request data and a tab-based interface. |
+| [Story Hub](https://github.com/Ansh339412/project-c71-story-hub-2) | A small React Native story-writing prototype with title, author and story inputs and a Firebase submission flow. |
+| [Exoplanet data cleaning](https://github.com/Ansh339412/Data-Cleaning-) | A Python and pandas exercise that removes selected columns, renames dataset fields and exports a cleaned CSV. |
 
 ## Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,git,github,vscode&perline=8" alt="Python, JavaScript, HTML, CSS, C++, Git, GitHub and Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,react,tailwind,git,github,vscode&perline=5" alt="Python, JavaScript, HTML, CSS, C++, React, Tailwind CSS, Git, GitHub and VS Code" />
 </p>
 
-<p align="center">
-  <sub>Currently deepening my programming fundamentals and learning to build complete, maintainable applications.</sub>
-</p>
+I’m continuing to build confidence with these tools through coursework, small experiments and application development. The icons represent technologies I’ve worked with or explored, not a claim of equal proficiency in each.
 
-## Learning
+## Learning & interests
 
-- **Introduction to Cybersecurity Tools & Cyberattacks** — IBM, Coursera.
-- **Introduction to Cybersecurity Careers** — IBM, Coursera.
-- Ongoing practice in programming, web development, Git/GitHub and application design.
+- **Programming foundations:** Python, JavaScript, C++ and problem solving.
+- **Web development:** responsive interfaces, component-based development and application data flows.
+- **Security:** completed IBM’s *Introduction to Cybersecurity Tools & Cyberattacks* and *Introduction to Cybersecurity Careers* courses on Coursera.
+- **Current interests:** thoughtful UI/UX, reliable application architecture, AI-assisted document workflows and practical cybersecurity.
 
 ## GitHub activity
 
@@ -95,10 +92,9 @@ These are learning and development explorations; I’ll add dedicated repositori
 ---
 
 <p align="center">
-  <strong>Have an interesting problem to solve?</strong><br/>
-  I’m always interested in learning, collaborating and building thoughtful projects.
+  <strong>Curious about building something useful?</strong><br/>
+  I’m always interested in learning from good ideas, thoughtful feedback and collaborative projects.
   <br/><br/>
-  <a href="https://linkedin.com/in/anshpreet-singh-57974b">Connect on LinkedIn</a>
-  &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/anshpreet-singh-57974b">Connect on LinkedIn</a> ·
   <a href="mailto:hakikatsingh099@gmail.com">Send an email</a>
 </p>
