@@ -57,6 +57,13 @@ A web application for discovering property listings and managing listings throug
 
 These repositories represent earlier learning projects. They are useful snapshots of concepts I have practised, rather than claims of production-ready products.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/learning-work-dark.svg">
+    <img src="assets/learning-work-light.svg" width="100%" alt="Three learning projects: Book Santa, Story Hub and a Python data-cleaning exercise." />
+  </picture>
+</p>
+
 | Project | What the code explores |
 |---|---|
 | [Book Santa](https://github.com/Ansh339412/book-santa-stage-3) | A React Native app prototype with book request and donation screens, Firebase-backed request data and a tab-based interface. |
