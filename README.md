@@ -1,29 +1,104 @@
-# 💫 About Me:
-🎓 Pursuing B.Tech in Computer Science at Lovely Professional University<br>💻 Passionate about building modern, user-centric web experiences and product-driven solutions<br>🌱 Currently exploring full-stack development, AI workflows, scalable architecture, and system design<br>🚀 I enjoy turning ideas into polished, functional, and impactful digital experiences
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Anshpreet Singh — developer building thoughtful digital experiences." />
+  </picture>
+</p>
 
-Working on -Trace-Vault a Platform for the users to store their exported whatsapp and instagtram chat 
-            SochSpace-Memories Capturing Platform
+<p align="center">
+  <a href="https://linkedin.com/in/anshpreet-singh-57974b">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:hakikatsingh099@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://anshpreet2009portfolio.lovable.app/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="#selected-work">Selected work</a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/anshpreet-singh-57974b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hakikatsingh099@gmail.com) 
+<p align="center"><strong>Computer Science student · Full-stack development · Exploring AI and cybersecurity</strong></p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=flat&logo=angularjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ansh339412&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Ansh339412&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ansh339412&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+I’m **Anshpreet Singh**, a Computer Science student at **Lovely Professional University**. I enjoy turning ideas into useful, well-crafted software — from responsive interfaces to applications backed by real data.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Ansh339412&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+My current focus is strengthening my foundations in **Python, JavaScript, HTML and CSS**, while learning how frontend experiences, backend logic, databases and security fit together in a complete product.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## How I approach building
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Ansh339412&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+    <img src="assets/workflow-light.svg" width="100%" alt="My development loop: understand the problem, design the experience, build the system, test and improve." />
+  </picture>
+</p>
+
+I like projects that solve a real problem. My approach is to understand the user journey first, build the smallest coherent version, validate the important flows, and improve the details without losing sight of reliability.
+
+## Selected work
+
+<p align="center">
+  <a href="https://github.com/Ansh339412/Real-estate-Website">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-hearth-dark.svg">
+      <img src="assets/card-hearth-light.svg" width="100%" alt="Hearth and Key — real-estate listing web application built with React, TypeScript, Tailwind CSS and Supabase." />
+    </picture>
+  </a>
+</p>
+
+### Hearth & Key — Real-estate web application
+
+A real-estate listing experience focused on making property discovery and listing management straightforward.
+
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS and Framer Motion.
+- **Data and authentication:** Supabase / PostgreSQL integration.
+- **Product flows:** account access, property listings, favourites, filters and owner-managed listing updates.
+- **Engineering:** shared repository layer, form validation, protected routes and database-level access rules.
+
+[Explore the repository](https://github.com/Ansh339412/Real-estate-Website) · [Visit the deployed project](https://ansh339412.github.io/Real-estate-Website/)
+
+## Currently exploring
+
+| Area | What I’m working towards |
+|---|---|
+| **Trace Vault** | Exploring a platform concept for organising exported WhatsApp and Instagram conversations. |
+| **SochSpace** | Exploring a digital space for preserving personal memories. |
+| **AI and document workflows** | Learning how AI-assisted systems can work with user-provided information and give useful, verifiable results. |
+| **Cybersecurity** | Building foundational knowledge through IBM cybersecurity coursework and practical learning. |
+
+These are learning and development explorations; I’ll add dedicated repositories and demos as they become ready to share.
+
+## Toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,git,github,vscode&perline=8" alt="Python, JavaScript, HTML, CSS, C++, Git, GitHub and Visual Studio Code" />
+</p>
+
+<p align="center">
+  <sub>Currently deepening my programming fundamentals and learning to build complete, maintainable applications.</sub>
+</p>
+
+## Learning
+
+- **Introduction to Cybersecurity Tools & Cyberattacks** — IBM, Coursera.
+- **Introduction to Cybersecurity Careers** — IBM, Coursera.
+- Ongoing practice in programming, web development, Git/GitHub and application design.
+
+## GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ansh339412&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ansh339412&layout=compact&hide_border=true&theme=transparent" alt="Most used languages on GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ansh339412&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ansh339412&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <strong>Have an interesting problem to solve?</strong><br/>
+  I’m always interested in learning, collaborating and building thoughtful projects.
+  <br/><br/>
+  <a href="https://linkedin.com/in/anshpreet-singh-57974b">Connect on LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:hakikatsingh099@gmail.com">Send an email</a>
+</p>
