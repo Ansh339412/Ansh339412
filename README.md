@@ -109,6 +109,18 @@ A selection of projects and experiments. Descriptions are based on the repositor
   </a>
 </p>
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Ansh339412&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=8" width="98%" alt="GitHub profile trophies"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/github-contribution-grid-snake.svg"/>
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
+</p>
+
 ## 05 / Currently learning
 
 - Strengthening programming fundamentals and problem-solving.
