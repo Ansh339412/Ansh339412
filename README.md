@@ -1,12 +1,12 @@
 <!-- ===================== HERO ===================== -->
 <div align="center">
-  <img src="assets/hero-dark.svg" width="100%" alt="Anshpreet Singh — developer profile" />
+  <img src="assets/hero-light.svg" width="100%" alt="Anshpreet Singh — developer profile" />
   <br/>
-  <a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=B89B72&center=true&vCenter=true&width=650&lines=Building+thoughtful+digital+experiences;Turning+ideas+into+working+software;Learning+by+building%2C+testing+and+refining" target="_blank">
+  <a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=557B70&center=true&vCenter=true&width=650&lines=Building+thoughtful+digital+experiences;Turning+ideas+into+working+software;Learning+by+building%2C+testing+and+refining" target="_blank">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=B89B72&center=true&vCenter=true&width=650&lines=Building+thoughtful+digital+experiences;Turning+ideas+into+working+software;Learning+by+building%2C+testing+and+refining" alt="Animated introduction" />
   </a>
   <br/><br/>
-  <a href="https://github.com/Ansh339412"><img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/Ansh339412"><img src="https://img.shields.io/badge/GitHub-34423B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://linkedin.com/in/anshpreet-singh-57974b"><img src="https://img.shields.io/badge/LinkedIn-315C55?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://anshpreet2009portfolio.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-A88963?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:hakikatsingh099@gmail.com"><img src="https://img.shields.io/badge/Email-786B5D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -26,7 +26,7 @@ I'm **Anshpreet Singh**, a Computer Science student at **Lovely Professional Uni
 - I learn by building, testing, debugging and documenting—not by claiming tools I haven't worked with.
 
 <p align="center">
-  <img src="assets/workflow-dark.svg" width="100%" alt="My workflow: understand, design, build, test and refine"/>
+  <img src="assets/workflow-light.svg" width="100%" alt="My workflow: understand, design, build, test and refine"/>
 </p>
 
 <p align="center">
@@ -98,18 +98,18 @@ A selection of projects and experiments. Descriptions are based on the repositor
 
 <p align="center">
   <a href="https://github.com/Ansh339412">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Ansh339412&show_icons=true&hide_border=true&bg_color=00000000&title_color=B89B72&icon_color=8EAA9A&text_color=9B9B9B&rank_icon=github" alt="GitHub statistics"/>
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Ansh339412&show_icons=true&hide_border=true&bg_color=F7F5EF&title_color=557B70&icon_color=B46A45&text_color=46534D&rank_icon=github" alt="GitHub statistics"/>
   </a>
   <a href="https://github.com/Ansh339412?tab=repositories">
     <img height="175" src="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/languages.svg" alt="Most used languages calculated from public repositories"/>
   </a>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ansh339412&hide_border=true&background=00000000&ring=B89B72&fire=C78B68&currStreakLabel=B89B72&sideLabels=9B9B9B&dates=777777" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=Ansh339412&hide_border=true&background=F7F5EF&ring=557B70&fire=B46A45&currStreakLabel=557B70&sideLabels=46534D&dates=7B817B" alt="Contribution streak"/>
 </p>
 <p align="center">
   <a href="https://github.com/Ansh339412?tab=repositories">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansh339412&bg_color=00000000&color=B89B72&line=8EAA9A&point=C78B68&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph"/>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ansh339412&bg_color=F7F5EF&color=557B70&line=8EAA9A&point=B46A45&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph"/>
   </a>
 </p>
 
@@ -118,11 +118,7 @@ A selection of projects and experiments. Descriptions are based on the repositor
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/github-contribution-grid-snake.svg" width="100%"/>
-  </picture>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Ansh339412/Ansh339412/output/github-contribution-grid-snake.svg" width="100%"/>
 </p>
 
 ## 05 / Currently learning
